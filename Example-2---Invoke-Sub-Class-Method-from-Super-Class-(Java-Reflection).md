@@ -4,4 +4,6 @@ Here I created base Class `Dispatcher` that picks all subclass method - with giv
 
 will be offered, that it will accepts one parameter and will call the best matching method of subclass.
 
-## Example :
+## Example : 
+[Dispatcher Class](https://github.com/Mhverma/learning-examples/blob/master/src/main/java/com/manoj/learning/Dispatcher.java)
+
