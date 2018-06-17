@@ -7,3 +7,5 @@ will be offered, that it will accepts one parameter and will call the best match
 ## Example : 
 [Dispatcher Class](https://github.com/Mhverma/learning-examples/blob/master/src/main/java/com/manoj/learning/Dispatcher.java)
 
+[Test Class](https://github.com/Mhverma/learning-examples/blob/master/src/main/java/com/manoj/learning/Test.java)
+
