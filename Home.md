@@ -8,9 +8,31 @@ Welcome to the learning-examples wiki!
  the index of B is smaller than A.
 ## Sample code
 
-> /**
->compare and sort the list of classes and their super classes. If class don't have any relationship will not be sorted and its position will not change.
+>Compare and sort the list of classes and their super classes. If class don't have any relationship will not be sorted and its position will not change.
 > 	 
 >  @param list  - {list of classes}
->  @return list - {sorted list of classes in such way the super class index is     before than sub class index.}
-> 	 */
+>  @return list - {sorted list of classes in such way the super class index is before than sub class index.}
+>
+
+public static List<Object> sortListOfClasses(List<Class<?>> list) {
+
+		return list.stream().sorted(new Comparator<Class<?>>() {
+			public int compare(Class<?> o1, Class<?> o2) {
+
+				if (o1.equals(o2)) {
+					return 0;
+
+				}
+				if (o1.isAssignableFrom(o2)) {
+					return -1;
+				} else {
+					if (!o2.isAssignableFrom(o2)) {
+						throw new IllegalArgumentException("Class have not relations");
+					}
+					return 1;
+				}
+			}
+		}).collect(Collectors.toList());
+
+	}
+`
